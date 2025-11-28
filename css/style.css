@@ -178,6 +178,7 @@ header nav li:last-of-type:hover a {
 #agency .client:first-of-type {
   background-color: #dbefe4;
 }
+
 #agency .client:last-of-type {
   background-color: #fdeed8;
 }
@@ -199,6 +200,10 @@ header nav li:last-of-type:hover a {
 
 #contact {
   background-color: #fde9db;
+}
+
+#contact .container {
+  max-width: 50rem;
 }
 #contact .icon {
   width: 1.5rem;
