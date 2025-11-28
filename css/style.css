@@ -1,5 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
 
+:root {
+  --main-color: #ff883b;
+}
+
 * {
   list-style: none;
   text-decoration: none;
@@ -11,8 +15,36 @@ body,
 html {
   background-color: #1b1333;
   color: #fff;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 
+section {
+  padding-bottom: 5rem;
+}
+
+::selection {
+  background-color: var(--main-color);
+  color: #1b1333;
+}
+
+::-webkit-scrollbar {
+  appearance: none;
+  width: 0.5rem;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--main-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #1b1333;
+  border-radius: 0.5rem;
+  -webkit-border-radius: 0.5rem;
+  -moz-border-radius: 0.5rem;
+  -ms-border-radius: 0.5rem;
+  -o-border-radius: 0.5rem;
+}
 /* Start Of Local FrameWork */
 
 .trans-03 {
@@ -23,9 +55,24 @@ html {
   -o-transition: all 0.3s;
 }
 
+input:active,
+input:focus {
+  outline: none;
+}
+
+.section-head span {
+  font-size: 0.8rem;
+  color: var(--main-color);
+  letter-spacing: 0.03rem;
+}
+
+.section-head h2 {
+  letter-spacing: 0.06rem;
+}
+
 /* End Of Local FrameWork */
 
-/* Start Of Header Stylling */
+/* Start Of Header Section Stylling */
 
 header .container {
   height: 4rem;
@@ -56,22 +103,113 @@ header nav a {
 
 header nav li:not(:last-of-type):hover a,
 .fa-beat-fade {
-  color: #ff883b;
+  color: var(--main-color);
 }
 
 header nav li:last-of-type a {
   background-color: #44b37c;
 }
 header nav li:last-of-type:hover a {
-  background-color: #ff883b;
+  background-color: var(--main-color);
 }
 
 .toggler-nav {
-  background-color: #ff883b;
+  background-color: var(--main-color);
 }
 
 .toggler-nav li {
   border-bottom: 1px solid #f8f8f859;
 }
 
-/* End Of Header Stylling */
+/* End Of Header Section Stylling */
+
+/* Start Of Landing Section Stylling */
+
+#landing .container {
+  min-height: calc(100vh - 4rem);
+}
+
+.land-content span:first-of-type {
+  color: var(--main-color);
+  font-size: 0.75rem;
+  letter-spacing: 0.1rem;
+}
+
+.land-content p {
+  font-size: 2.5rem;
+}
+
+#landing .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--main-color);
+  right: 0.1rem;
+  cursor: pointer;
+}
+
+#landing .scroll-down {
+  cursor: pointer;
+}
+
+#landing .scroll-down > * {
+  color: var(--main-color);
+}
+
+/* End Of Landing Section Stylling */
+
+/* Start Of Services Section Stylling */
+
+#services .service img {
+  width: 2rem;
+}
+
+/* End Of Services Section Stylling */
+
+/* Start Of Team Section Stylling */
+
+#team .btn:hover {
+  color: var(--main-color) !important;
+}
+
+/* End Of Team Section Stylling */
+
+/* Start Of Agency Section Stylling */
+
+#agency .client:first-of-type {
+  background-color: #dbefe4;
+}
+#agency .client:last-of-type {
+  background-color: #fdeed8;
+}
+
+#agency .client img {
+  width: 5rem;
+  height: 5rem;
+}
+
+#agency .client .title {
+  font-size: 0.8rem;
+  color: var(--main-color);
+  letter-spacing: 0.04rem;
+}
+
+/* End Of Agency Section Stylling */
+
+/* Start Of Contact Section Stylling */
+
+#contact {
+  background-color: #fde9db;
+}
+#contact .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--main-color);
+  right: 0.1rem;
+  cursor: pointer;
+}
+
+#contact .container .social a:hover {
+  color: var(--main-color) !important;
+}
+
+/* End Of Contact Section Stylling */
